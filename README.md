@@ -2,17 +2,18 @@
 
 A Fabric mod for Minecraft 1.19.2 that revamps 8 vanilla mobs to be more useful with tons of new features.
 
----
-
+## Download
+Download the latest release on **[Modrinth](https://modrinth.com/mod/daplow-mob-revamp)**.
 
 # Currently Added:
-- 10 new items
-- 2 new block
-- 3 new potion effects
-- 2 new weapons
-- 2 new chestplate
-- 1 new leggings
-- 2 new structures
+- **11** new items
+- **2** new blocks
+- **4** new potion effects
+- **2** new weapons
+- **2** new chestplates
+- **1** new leggings
+- **1** new boots
+- **2** new structures
 
 ## Impressive Features:
 * **Custom AI & Entity Behavior Overrides (Piglin Chestplate):**
@@ -24,7 +25,7 @@ A Fabric mod for Minecraft 1.19.2 that revamps 8 vanilla mobs to be more useful 
 * **Custom Dynamic Entity Shader/Renderer (Wither Chestplate):**
   Engineered a specialized `WitherChestplateRenderer` class to render a dynamic, translucent energy shield overlay (mimicking the Wither boss aesthetic) instead of relying on standard static armor textures, utilizing custom vertex consumer rendering and render-layer states.
 
-## 🛠️ Tech Stack & Architecture
+## Tech Stack & Architecture
 * **Language:** Java
 * **Mod Loader:** Fabric API
 * **Build Tool:** Gradle
