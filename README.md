@@ -15,7 +15,7 @@ Download the latest release on **[Modrinth](https://modrinth.com/mod/daplow-mob-
 - **1** new boots
 - **2** new structures
 
-## Impressive Features:
+## Features:
 * **Custom AI & Entity Behavior Overrides (Piglin Chestplate):**
   Engineered custom behavioral logic for aggressive mobs (Piglin Brutes) by injecting bytecode via Mixins into the `PiglinEntity` and `PiglinEntityBrain` classes. Successfully bypassed default aggro logic to implement a custom neutral faction-state system based on player equipment.
 * **Procedural Entity Animation & State Injection (Warden Custom Attack):**
